@@ -1,0 +1,60 @@
+.contact-page {
+  min-height: calc(100vh - 70px);
+  padding: 40px 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 30px;
+}
+
+.contact-info h2,
+.contact-map h2 {
+  font-size: 24px;
+  color: var(--dark);
+  margin-bottom: 25px;
+}
+
+.info-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-icon {
+  font-size: 30px;
+}
+
+.info-item h3 {
+  font-size: 16px;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.info-item p {
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.map-container {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 350px;
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

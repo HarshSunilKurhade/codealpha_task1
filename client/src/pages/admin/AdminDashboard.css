@@ -1,0 +1,93 @@
+.admin-page {
+  min-height: calc(100vh - 70px);
+  padding: 40px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.stat-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  animation: fadeIn 0.5s ease;
+}
+
+.stat-icon {
+  font-size: 40px;
+}
+
+.stat-info h3 {
+  font-size: 28px;
+  color: var(--dark);
+  margin-bottom: 5px;
+}
+
+.stat-info p {
+  color: var(--gray);
+  font-size: 14px;
+}
+
+.recent-section {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: var(--shadow);
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: var(--gray);
+}
+
+.feedback-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feedback-item {
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.feedback-item:last-child {
+  border-bottom: none;
+}
+
+.feedback-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.feedback-user {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.feedback-rating {
+  color: #f39c12;
+}
+
+.feedback-message {
+  color: var(--gray);
+  font-size: 14px;
+}
+
+.feedback-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 10px;
+}

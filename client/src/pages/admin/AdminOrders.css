@@ -1,0 +1,107 @@
+.admin-orders-page {
+  min-height: calc(100vh - 70px);
+  padding: 40px 0;
+}
+
+.date-filter {
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.date-filter label {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.date-filter input {
+  padding: 10px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.orders-table {
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.orders-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.orders-table th {
+  background: var(--secondary);
+  color: var(--white);
+  font-weight: 600;
+}
+
+.orders-table tr:hover {
+  background: #f9f9f9;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-info strong {
+  color: var(--dark);
+}
+
+.user-info span {
+  font-size: 12px;
+  color: var(--gray);
+}
+
+.order-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--gray);
+}
+
+.status-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 80px;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.no-orders p {
+  color: var(--gray);
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .orders-table {
+    overflow-x: auto;
+  }
+
+  .orders-table table {
+    min-width: 800px;
+  }
+}
